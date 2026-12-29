@@ -1,0 +1,2 @@
+Case,Integrated,Recovered,FinalWithin,Entry_s,Settling_s,Arm_deg,ArmRate,PendRate,Cmd_Nm,Applied_Nm,Sat_pct,Transitions,Reentries,FinalTheta,FinalAlpha,FinalThetaDot,FinalAlphaDot,Reason
+Nominal,1,1,1,1.27142743412777,4.38710348039564,129.211454832252,9.76673739480978,13.9644485565192,3.56859531144286,0.5,2.02428630818065,2,0,8.02533297792336e-14,1.95399252334028e-14,2.81197805214166e-13,-5.95939687322073e-13,

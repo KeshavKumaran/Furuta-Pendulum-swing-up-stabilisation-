@@ -1,0 +1,11 @@
+.development/
+generated/
+.vscode/
+.idea/
+*.asv
+*.m~
+*.mex*
+slprj/
+.DS_Store
+Thumbs.db
+temporary_frames/
