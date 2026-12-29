@@ -4,6 +4,10 @@ A single motor rotates a horizontal arm to swing a passive pendulum from downwar
 
 ## Demonstrations
 
+![Nominal Furuta pendulum swinging up from downward rest and balancing upright](media/swing-up.gif)
+
+The first five seconds of the saved nominal MATLAB run, shown at real speed.
+
 Run `setup_project` followed by `export_demos` to render the nominal swing-up and disturbance recovery videos from saved MATLAB trajectories. In D5 the external load begins at 5 s and lasts 150 ms. [Animation geometry](docs/geometry.md)
 
 ## Mathematical model
